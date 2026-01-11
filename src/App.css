@@ -1,0 +1,4 @@
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, rgb(255, 255, 255) 0%, rgb(0, 191, 255) 100%);
+}
